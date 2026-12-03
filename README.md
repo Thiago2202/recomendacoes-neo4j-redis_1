@@ -1,5 +1,3 @@
-# Recomendações com Neo4j e carrinho com Redis
-
 Entregável de Modelagem de Banco de Dados das semanas 09 e 12. O projeto usa dados fictícios de uma loja esportiva e inclui scripts para `cypher-shell` e `redis-cli`.
 
 ## Grafo de recomendações
