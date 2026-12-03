@@ -1,0 +1,2 @@
+DEL cart:user:u1
+EXISTS cart:user:u1

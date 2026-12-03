@@ -1,0 +1,5 @@
+MULTI
+HSET cart:session:demo-abandono MEI-001 1
+EXPIRE cart:session:demo-abandono 5
+EXEC
+TTL cart:session:demo-abandono

@@ -1,0 +1,6 @@
+MULTI
+HSET cart:user:u1 BER-001 2 CAM-001 1
+EXPIRE cart:user:u1 86400
+EXEC
+HGETALL cart:user:u1
+TTL cart:user:u1
